@@ -89,3 +89,4 @@ wisecow-ingress.yml: Manages external access to services within the cluster. It 
 ## Conclusion
 
 This setup provides a robust CI/CD pipeline for deploying the Wisecow application to AWS EKS using GitHub Actions. By following the steps outlined in this README, you can automate the build, push, and deployment process, ensuring a smooth and efficient workflow.
+# wisecow
